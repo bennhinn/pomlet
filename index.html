@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Pomlet fuzzy companion</title>
+<meta name="claude:search" content="A playful landing page for Pomlet, an imaginary fuzzy desk companion. A real-time 3D furry creature follows the cursor with its eyes, squishes when poked, and changes colour and accessories. Soft periwinkle blue with puffy clay cards, embossed buttons, a plush star and a glowing cursor trail. Similar to a 3D mascot or plush toy product site.">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Quicksand:wght@500;600;700&display=swap">
+<link rel="stylesheet" href="style.css"></head><body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="pom" viewBox="0 0 40 32"><path fill="currentColor" d="M7 12C5 4 9 0 14 5q6-2 12 0c5-5 9-1 7 7 5 5 5 19-13 19S2 17 7 12z"/><circle cx="14.5" cy="17" r="2.3" fill="#27305f"/><circle cx="25.5" cy="17" r="2.3" fill="#27305f"/><path d="M17.5 21q2.5 2.6 5 0" fill="none" stroke="#27305f" stroke-width="1.5" stroke-linecap="round"/></symbol></svg>
+
+<header class="hero" id="top">
+ <nav aria-label="Main"><a class="logo" href="#top"><svg><use href="#pom"/></svg>Pomlet</a>
+  <span class="links"><a href="#why">Why Pomlet</a><a href="#story">Our story</a><a href="#makeover">Colours</a><a href="#ritual">How it works</a></span>
+  <a class="btn" href="#hello">Say hello</a></nav>
+ <div class="floaters" aria-hidden="true"></div>
+ <div class="intro"><h1>A small soft friend for big loud days.</h1>
+  <p>Pomlet sits on your desk, watches what you do, and now and then reminds you to breathe out.</p>
+  <a class="btn glass" href="#makeover">Meet your Pomlet</a></div>
+ <canvas class="pet" data-view="hero" role="img" aria-label="A round, furry cream creature with small ears and blue glasses. Its eyes follow your cursor."></canvas>
+ <p class="hint">Go on, poke it.</p>
+</header>
+
+<main>
+<section class="why wrap" id="why">
+ <div><h2>Looking after yourself, in tiny amounts.</h2><p>No streaks, no scores, no charts of your mood. Just a fluffy thing with one good idea at a time.</p><a class="btn" href="#story">Read our story</a></div>
+ <ul class="steps">
+  <li style="--c:#ffc3cd"><svg><use href="#pom"/></svg><h3>A pause, not a task</h3><p>Each nudge takes under a minute. Ignore it and nothing happens.</p></li>
+  <li style="--c:#dcc3fa"><svg><use href="#pom"/></svg><h3>A friend in your colour</h3><p>Five fluffs, five temperaments. Pick the one that feels like today.</p></li>
+  <li style="--c:#bfeaa9"><svg><use href="#pom"/></svg><h3>A thought to keep</h3><p>Save the ones you like and find them again on a harder day.</p></li></ul>
+</section>
+
+<section class="wrap" id="story"><div class="story">
+ <div class="starbox"><canvas data-view="star" role="img" aria-label="A plush, furry cream star turning slowly"></canvas>
+  <span>slow mornings</span><span>good crumbs</span><span>window weather</span></div>
+ <div><h2>It started with a wish on a wonky star.</h2><p>We wanted something gentler than another app: a companion that notices small good things and points at them. So we made it round, gave it ears, and taught it to stare.</p><a class="btn glass" href="#makeover">Adopt a Pomlet</a></div></div>
+</section>
+
+<section class="wrap" id="makeover">
+ <div class="make">
+  <div class="card"><h2>Give your Pomlet a new fluff.</h2><p>Choose a colour, add something to wear, then stroke the fur.</p>
+   <fieldset id="wear"><legend>Wearing</legend></fieldset>
+   <button class="btn" id="adopt">Make it mine</button><p id="said" role="status"></p></div>
+  <div class="stage"><canvas data-view="make" role="img" aria-label="Your Pomlet in the chosen colour"></canvas></div>
+  <div class="card about"><div class="tag"><svg><use href="#pom"/></svg><b id="nm"></b></div><span class="mood" id="mood"></span><p class="say" id="say1"></p><p class="say" id="say2"></p><p id="bio"></p></div>
+ </div>
+ <div class="swatches" role="group" aria-label="Fluff colour"></div>
+</section>
+
+<section class="notes"><div class="wrap">
+ <div><h2>Things a Pomlet might say.</h2><p>Small words that turn up between one thing and the next.</p><a class="btn" href="#hello">Get one by email</a></div>
+ <div class="belts"><div class="belt"></div><div class="belt back"></div></div></div>
+</section>
+
+<section class="ritual wrap" id="ritual"><h2>A tiny ritual for softer days.</h2><p>Three steps, about a minute, no equipment.</p>
+ <ol><li style="--c:#ffd0d6;--d:#ffc0c9"><svg><use href="#pom"/></svg><h3>Choose your fluff</h3><p>Pick the colour and mood that suit you today.</p></li>
+ <li style="--c:#cde4fb;--d:#bbd9f8"><svg><use href="#pom"/></svg><h3>Take one nudge</h3><p>Three slow breaths, or noticing one good thing.</p></li>
+ <li style="--c:#d3f2bf;--d:#c2eaab"><svg><use href="#pom"/></svg><h3>Carry it along</h3><p>Let that minute make the next hour a bit lighter.</p></li></ol>
+</section>
+</main>
+
+<footer id="hello">
+ <div class="wrap foot"><div><a class="logo" href="#top"><svg><use href="#pom"/></svg>Pomlet</a><p>A soft place to pause.<br>hello@pomlet.example</p></div>
+ <div><h3>Explore</h3><a href="#why">Why Pomlet</a><a href="#makeover">Colours</a><a href="#ritual">How it works</a></div>
+ <div><h3>Our world</h3><a href="#story">Our story</a><a href="#top">Back to the top</a></div>
+ <form><label for="mail">Invite a Pomlet along</label><div><input id="mail" type="email" required placeholder="you@example.com" autocomplete="email"><button>Send</button></div><p role="status" id="sent">One kind note a week.</p></form></div>
+ <canvas class="pet" data-view="foot" role="img" aria-label="The furry creature again, watching you"></canvas>
+ <p class="small">Pomlet is an imaginary product, made as a demo.</p>
+</footer>
+<canvas id="trail" aria-hidden="true"></canvas>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js"></script>
+<script src="fur.js"></script><script src="page.js"></script>
+</body></html>
